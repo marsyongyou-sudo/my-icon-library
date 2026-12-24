@@ -1,1 +1,42 @@
-{"description": "自用图标｜更新时间：2026-12-24", "icons": [{"name": "豆包2", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/doubao2.gif"}, {"name": "豆包1", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/doubao1.gif"}, {"name": "12月24日", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/1224.gif"}, {"name": "重新干饭", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/ganfan.gif"}, {"name": "CC碰撞", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/cc.gif"}, {"name": "OK动态", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/ok.gif"}, {"name": "光影Ultra-动态转焦", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/guangying-ultra.gif"}, {"name": "予初动态", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/yuchu.gif"}, {"name": "NONmini动态", "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/NONmini%E8%B1%86%E5%8C%85%E5%8A%A8%E6%80%81.gif"}], "name": "靓坤的图标库"}
+{
+  "name": "靓坤的图标库",
+  "description": "自用图标｜更新时间：2026-12-24",
+  "icons": [
+    {
+      "name": "豆包2",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/doubao2.gif"
+    },
+    {
+      "name": "豆包1",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/doubao1.gif"
+    },
+    {
+      "name": "12月24日",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/1224.gif"
+    },
+    {
+      "name": "重新干饭",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/ganfan.gif"
+    },
+    {
+      "name": "CC碰撞",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/cc.gif"
+    },
+    {
+      "name": "OK动态",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/ok.gif"
+    },
+    {
+      "name": "光影Ultra-动态转焦",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/guangying-ultra.gif"
+    },
+    {
+      "name": "予初动态",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/yuchu.gif"
+    },
+    {
+      "name": "NONmini动态",
+      "url": "https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/NONmini%E8%B1%86%E5%8C%85%E5%8A%A8%E6%80%81.gif"
+    }
+  ]
+}
