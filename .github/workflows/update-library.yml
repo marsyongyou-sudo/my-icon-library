@@ -1,0 +1,31 @@
+name: 自动生成图标库
+on:
+  push:
+    paths: ["icons/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 扫描 icons 生成 library.json
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.parse, datetime, collections
+          names={"doubao2.gif":"豆包2","doubao1.gif":"豆包1","1224.gif":"12月24日","ganfan.gif":"重新干饭","cc.gif":"CC碰撞","ok.gif":"OK动态","guangying-ultra.gif":"光影Ultra-动态转焦","yuchu.gif":"予初动态","NONmini豆包动态.gif":"NONmini动态","nonmini-pixel.gif":"NONmini像素动态","animation.gif":"NONmini像素动态"}
+          icons=[]
+          for f in sorted(os.listdir("icons")):
+              if f.lower().endswith((".gif",".png",".jpg",".jpeg",".webp")):
+                  icons.append({"name":names.get(f,os.path.splitext(f)[0]),"url":"https://raw.githubusercontent.com/marsyongyou-sudo/my-icon-library/main/icons/"+urllib.parse.quote(f)})
+          d=collections.OrderedDict([("name","靓坤的图标库"),("description","自用图标｜更新时间："+datetime.date.today().isoformat()),("icons",icons)])
+          open("library.json","w").write(json.dumps(d,ensure_ascii=False,indent=2))
+          PY
+      - name: 提交
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add library.json
+          git diff --cached --quiet || git commit -m "自动更新 library.json"
+          git push
